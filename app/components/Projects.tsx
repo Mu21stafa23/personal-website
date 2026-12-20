@@ -44,6 +44,14 @@ const projects: Project[] = [
     source: 'https://github.com/Mu21stafa23/maalam-api',
   },
   {
+    name: 'Moon Mining, Gold Mining Management for Sudan',
+    description:
+      'Arabic multi-company system for gold-mining companies in Sudan, with each company\'s data kept completely separate. It covers production by site and day, sales and invoices, expenses with manager approval (whoever records an expense cannot approve it), workers, attendance and payroll, machines and fuel, the treasury, partners and profit sharing, full accounting, and gold tracked by the gram. Built as a trial with demo data, with subscriptions and free-trial periods managed from an owner panel.',
+    stack: ['Python', 'Django', 'PostgreSQL', 'Docker'],
+    image: '/projects/moon-mining.svg',
+    demo: 'https://moon-mining.onrender.com',
+  },
+  {
     name: 'One Gate Group',
     description:
       'Company website for One Gate Group Sudan. One site holds a dedicated sub-site for each of the group\'s sectors, including airport services, cold storage, fish export and hotel services, in English and Arabic.',
